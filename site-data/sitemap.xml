@@ -194,6 +194,12 @@
 		<priority>0.6</priority>
 	</url>
 	<url>
+		<loc>https://heatlabs.net/blog/2026-year-in-review</loc>
+		<lastmod>2026-11-19</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
 		<loc>https://heatlabs.net/blog/are-we-approaching-the-launch</loc>
 		<lastmod>2026-11-19</lastmod>
 		<changefreq>weekly</changefreq>
