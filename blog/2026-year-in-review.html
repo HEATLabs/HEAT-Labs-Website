@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+  <!--
+  Hey you... yeah, you with the scraper.
+
+  What are you doing? Parsing divs like it’s 2009?
+  This ain’t a secret government site, it’s fully open source.
+
+  Save yourself the trouble and:
+  Check us out on GitHub: https://github.com/HEATLabs
+  Slide into our Discord: https://discord.gg/KRYEw9aGZT
+
+  Seriously, we *want* you to see the code. Talk to us, we’re cool.
+  Unless you're using regex to parse HTML... then we have *questions*.
+
+  Stay fabulous, dev friend.
+  -->
+<html lang="en">
+  <head>
+    <!-- Main meta tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Page title displayed in the browser tab -->
+    <title>2026: Year in Review - HEAT Labs</title>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="HEAT Labs - 2026: Year in Review">
+    <meta name="description" content="2026: Year in Review - HEAT Labs developer insights on World of Tanks: HEAT development and community building. Expert analysis and updates.">
+    <meta name="author" content="HEAT Labs Team">
+    <meta name="copyright" content="© 2025 - 2026 HEAT Labs by SINEWAVE Development. All rights reserved.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="English">
+    <!-- Keywords -->
+    <meta name="keywords" content="world of tanks heat, tank database, heat labs, armor profiles, tank comparison, map information, tank statistics, community guides, wot heat, game news">
+    <!-- Website Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "HEAT Labs",
+      "url": "https://heatlabs.net",
+      "logo": "https://cdn5.heatlabs.net/logo/logo.webp",
+      "sameAs": [
+        "https://changelog.heatlabs.net",
+        "https://bot.heatlabs.net",
+        "https://statistics.heatlabs.net",
+        "https://status.heatlabs.net",
+        "https://social.heatlabs.net",
+        "https://discord.heatlabs.net",
+        "https://app.heatlabs.net",
+        "https://mods.heatlabs.net",
+        "https://games.heatlabs.net",
+        "https://dev.heatlabs.net",
+        "https://x.com/HEAT_Labs",
+        "https://github.com/HEATLabs",
+        "https://www.youtube.com/@HEATLabs-Official",
+        "https://www.tiktok.com/@heatlabs_official",
+        "https://www.twitch.tv/HEATLabs",
+        "https://www.instagram.com/heatlabs_official",
+        "https://buymeacoffee.com/heatlabs",
+        "https://ko-fi.com/heatlabs"
+      ],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "contactType": "Contact Form",
+        "url": "https://heatlabs.net/resources/contact-us"
+      }]
+    }
+    </script>
+    <!-- WebPage Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "2026: Year in Review - HEAT Labs",
+      "description": "2026: Year in Review - HEAT Labs developer insights on World of Tanks: HEAT development and community building. Expert analysis and updates.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HEAT Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cdn5.heatlabs.net/logo/logo.webp"
+        }
+      }
+    }
+    </script>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "name": "Breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://heatlabs.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Official Blog",
+          "item": "https://heatlabs.net/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "2026: Year in Review",
+          "item": "https://heatlabs.net/blog/2026-year-in-review"
+        }
+      ]
+    }
+    </script>
+    <!-- BlogPost Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "2026: Year in Review",
+      "description": "2026: Year in Review - HEAT Labs developer insights on World of Tanks: HEAT development and community building. Expert analysis and updates.",
+      "image": "https://cdn5.heatlabs.net/social-share/HEATLabs.png",
+      "datePublished": "2025-09-13T10:00:00Z",
+      "dateModified": "2025-09-13T12:00:00Z",
+      "author": {
+        "@type": "Organization",
+        "name": "HEAT Labs",
+        "url": "https://heatlabs.net"
+      }
+    }
+    </script>
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://heatlabs.net/blog/2026-year-in-review">
+    <!-- Sitemap -->
+    <link rel="sitemap" type="application/xml" href="https://heatlabs.net/site-data/sitemap.xml">
+    <!-- Theme Checker -->
+    <script>
+      // Immediately set theme class before rendering begins
+      (function() {
+        try {
+          const savedTheme = localStorage.getItem('theme');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          // Default to dark theme if saved or system preference
+          if (savedTheme === 'dark-theme' || (!savedTheme && prefersDark)) {
+            document.documentElement.classList.add('dark-theme');
+          } else {
+            document.documentElement.classList.add('light-theme');
+          }
+        } catch (e) {
+          console.error('Theme initialization error:', e);
+          document.documentElement.classList.add('light-theme');
+        }
+      })();
+    </script>
+    <!-- Main stylesheets -->
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/libraries/tailwind.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/libraries/font-awesome/all.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/main.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/misc.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/login-modal.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/deny-mobile.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/external-link.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/wip-modal.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/easter-eggs/radio.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/pages/blog-pages.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/settings.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/context-menu.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/header.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/footer.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/sidebar.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/cta.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/no-scrollbar.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/search.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/warning.css">
+    <link rel="stylesheet" href="https://cdn0.heatlabs.net/css-static/modules/banner.css">
+    <!-- Favicon for all browsers -->
+    <link rel="icon" href="https://cdn5.heatlabs.net/favicons/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="https://cdn5.heatlabs.net/favicons/favicon.ico" type="image/x-icon">
+    <!-- Apple Touch Icons (for iOS home screen bookmarks) -->
+    <link rel="apple-touch-icon" sizes="57x57" href="https://cdn5.heatlabs.net/apple/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="https://cdn5.heatlabs.net/apple/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://cdn5.heatlabs.net/apple/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="https://cdn5.heatlabs.net/apple/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://cdn5.heatlabs.net/apple/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://cdn5.heatlabs.net/apple/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://cdn5.heatlabs.net/apple/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://cdn5.heatlabs.net/apple/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://cdn5.heatlabs.net/apple/apple-icon-180x180.png">
+    <!-- Favicons for different devices -->
+    <link rel="icon" type="image/png" sizes="192x192" href="https://cdn5.heatlabs.net/android/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://cdn5.heatlabs.net/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://cdn5.heatlabs.net/favicons/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://cdn5.heatlabs.net/favicons/favicon-16x16.png">
+    <!-- Yandex-specific meta tags -->
+    <link rel="yandex-tableau-widget" href="https://heatlabs.net/site-data/yandex-browser-manifest.json">
+    <!-- Theme Support Declaration -->
+    <meta name="color-scheme" content="light dark">
+    <!-- Disable all automatic formatting detection -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="email=no">
+    <meta name="format-detection" content="address=no">
+    <!-- Web Manifest -->
+    <link rel="manifest" href="https://heatlabs.net/site-data/site.manifest">
+    <!-- Windows-specific tiles (for pinned sites in Windows Start menu) -->
+    <meta name="msapplication-TileColor" content="#141312">
+    <meta name="msapplication-TileImage" content="https://cdn5.heatlabs.net/microsoft/ms-icon-144x144.png">
+    <meta name="msapplication-config" content="https://heatlabs.net/site-data/browserconfig.xml">
+    <!-- Safari-specific meta tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="HEAT Labs">
+    <!-- Browser UI color -->
+    <meta name="theme-color" content="#141312">
+    <meta name="msapplication-navbutton-color" content="#141312">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#141312">
+    <!-- Open Graph Meta Tags (for social media sharing, mainly Facebook) -->
+    <meta property="og:title" content="HEAT Labs - 2026: Year in Review">
+    <meta property="og:description" content="2026: Year in Review - HEAT Labs developer insights on World of Tanks: HEAT development and community building. Expert analysis and updates.">
+    <meta property="og:image" content="https://cdn5.heatlabs.net/social-share/HEATLabs.png">
+    <meta property="og:image:alt" content="Your one-stop solution for comprehensive statistics insights and guides for World of Tanks: HEAT">
+    <meta property="og:url" content="https://heatlabs.net/blog/2026-year-in-review">
+    <meta property="og:type" content="article">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="320">
+    <meta property="og:site_name" content="HEAT Labs">
+    <meta property="og:locale" content="en_US">
+    <!-- Twitter Card Meta Tags (for better sharing on Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@HEAT_Labs">
+    <meta name="twitter:creator" content="@HEAT_Labs">
+    <meta name="twitter:title" content="HEAT Labs - 2026: Year in Review">
+    <meta name="twitter:description" content="2026: Year in Review - HEAT Labs developer insights on World of Tanks: HEAT development and community building. Expert analysis and updates.">
+    <meta name="twitter:image" content="https://cdn5.heatlabs.net/social-share/HEATLabs.png">
+    <meta name="twitter:image:alt" content="HEAT Labs - Your one-stop solution for comprehensive statistics insights and guides for World of Tanks: HEAT">
+  </head>
+  <body>
+    <!-- Custom Privacy-Focused Tracking Pixel -->
+    <img src="https://views.heatlabs.net/api/track/pcwstats-tracker-pixel-2026-year-in-review.png" alt="HEAT Labs Tracking View Counter" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;" class="heatlabs-tracking-pixel" data-page="2026-year-in-review">
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="flex items-center justify-between">
+          <button id="closeSidebar" class="sidebar-close-btn">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+      <nav class="flex-grow">
+        <ul class="space-y-2">
+          <li>
+            <a href="../" class="sidebar-link">
+              <i class="fas fa-home"></i>
+              <span>Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="../tanks" class="sidebar-link">
+              <i class="fas fa-shield-alt"></i>
+              <span>Tank Statistics</span>
+            </a>
+          </li>
+          <li>
+            <a href="../agents" class="sidebar-link">
+              <i class="fas fa-user-gear"></i>
+              <span>Agent Insights</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="sidebar-link wip">
+              <i class="fas fa-users"></i>
+              <span>Player Statistics</span>
+            </a>
+          </li>
+          <li>
+            <a href="../maps" class="sidebar-link">
+              <i class="fas fa-map"></i>
+              <span>Map Knowledge</span>
+            </a>
+          </li>
+          <li>
+            <a href="../guides" class="sidebar-link">
+              <i class="fas fa-book-open"></i>
+              <span>Game Guides</span>
+            </a>
+          </li>
+          <li>
+            <a href="../builds" class="sidebar-link">
+              <i class="fas fa-wrench"></i>
+              <span>Common Builds</span>
+            </a>
+          </li>
+          <li>
+            <a href="//mods.heatlabs.net" class="sidebar-link">
+              <i class="fas fa-toolbox"></i>
+              <span>Game Mods</span>
+            </a>
+          </li>
+          <li>
+            <a href="../playground" class="sidebar-link">
+              <i class="fa-solid fa-gamepad"></i>
+              <span>Playground</span>
+            </a>
+          </li>
+          <li>
+            <a href="//bot.heatlabs.net" class="sidebar-link">
+              <i class="fa-solid fa-robot"></i>
+              <span>Discord App</span>
+            </a>
+          </li>
+          <li>
+            <a href="../news" class="sidebar-link">
+              <i class="fas fa-newspaper"></i>
+              <span>Game News</span>
+            </a>
+          </li>
+          <li>
+            <a href="../asset-gallery" class="sidebar-link">
+              <i class="fas fa-database"></i>
+              <span>Asset Gallery</span>
+            </a>
+          </li>
+          <li>
+            <a href="../tournaments" class="sidebar-link">
+              <i class="fas fa-trophy"></i>
+              <span>Tournaments</span>
+            </a>
+          </li>
+          <li>
+            <a href="../blog" class="sidebar-link active">
+              <i class="fas fa-blog"></i>
+              <span>Official Blog</span>
+            </a>
+          </li>
+          <li>
+            <a href="../legal" class="sidebar-link">
+              <i class="fas fa-balance-scale"></i>
+              <span>Project Policies</span>
+            </a>
+          </li>
+          <li>
+            <a href="../resources/about-us" class="sidebar-link">
+              <i class="fas fa-info-circle"></i>
+              <span>About the Project</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <!-- Main Content -->
+    <div class="content-wrapper">
+      <!-- Header/Navbar -->
+      <header class="navbar">
+        <div class="container mx-auto px-4">
+          <div class="flex justify-between items-center py-3">
+            <div class="flex items-center space-x-4">
+              <button id="openSidebar" class="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+              <div class="brand-logo-container">
+                <a href="../" class="brand-logo">
+                  <img src="https://cdn5.heatlabs.net/logo/logo.webp" alt="HEAT Labs Logo" class="brand-logo-img">
+                  <span>HEAT Labs</span>
+                </a>
+                <a href="//changelog.heatlabs.net" class="beta-tag">Loading</a>
+              </div>
+            </div>
+            <div class="navbar-actions">
+              <button id="openSearch" class="search-button">
+                <i class="fas fa-search"></i>
+              </button>
+              <button id="openSettings" class="settings-button">
+                  <i class="fas fa-cog"></i>
+              </button>
+              <a href="//changelog.heatlabs.net" class="system-status">
+                <i class="fa-solid fa-clipboard-list"></i>
+              </a>
+              <button id="openLogin" class="login-button wip">
+                <i class="fa-solid fa-circle-user"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- blog Header -->
+      <section class="blog-header">
+        <div class="container mx-auto px-4">
+          <div class="blog-meta">
+            <span class="blog-type-badge">Developer Insights</span>
+            <span>
+              <i class="far fa-clock mr-1"></i> 20 min read </span>
+            <span>
+              <i class="far fa-calendar-alt mr-1"></i>December 25, 2026 </span>
+          </div>
+          <h1 class="blog-title">2026: Year in Review</h1>
+          <div class="blog-author">
+            <img src="https://cdn5.heatlabs.net/logo/logo.webp" alt="Author" class="author-avatar">
+            <div>
+              <p class="author-name">HEAT Labs Team</p>
+              <p class="author-title">Developer Insights</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- blog Content -->
+      <section class="section py-8">
+        <div class="container mx-auto px-4">
+          <div class="blog-content-wrapper">
+            <!-- Main Content -->
+            <div class="blog-main-content">
+              <div class="blog-text">
+                <!-- Introduction -->
+                <h2 id="introduction">Introduction</h2>
+                <p>Another year has flown by, and what a year it's been. 2026 has been a pretty big one for HEAT Labs. We've introduced new tools, expanded the team, launched new ways to support the project and, perhaps most importantly, continued to grow alongside the World of Tanks: HEAT community. (Don’t laugh)</p>
+                <p>At the start of the year, we had a list of things we wanted to get done. Some were ambitious, some took a little longer than expected, and a few probably involved more coffee than we'd care to admit. But how did we get on? Let's take a look</p>
+                <!-- Section 1 -->
+                <h3 id="section-1">A bigger team, with some very talented additions</h3>
+                <p>First things first, we'd like to give a proper shoutout to two people who've become an important part of the HEAT Labs team this year: Adamantium and Pyogenics</p>
+                <p>Both joined us as 3D Content Specialists in 2026. They’ve brought with them a wealth of talent and experience to the project with a particular talent of shouting at Blender. Since the start, they’ve put in countless hours working on some rather exciting things behind the scenes and helping us take the next steps towards features we've wanted to introduce for quite some time.</p>
+                <p>Their work is already laying the foundations for some of our biggest upcoming features and as we move into 2027 you'll be able to see the results of those efforts. A massive thank you to both of you for everything you've contributed so far. We're looking forward to showing everyone what you've been working on.</p>
+                <!-- Section 2 -->
+                <h3 id="section-2">The wider community, a thank you for showing support</h3>
+                <p>One of the most rewarding parts of HEAT Labs has been the friendships and connections we've made along the way. What started as a community project has introduced us to some genuinely great people within the World of Tanks: HEAT community. Some of those connections have turned into friendships, collaborations and partnerships that we probably wouldn't have made otherwise. We’d also like to thank WarGaming for showing support for the project and their voluntary help behind the scenes.</p>
+                <p>Not every contribution needs to be a major feature or a big development milestone to make a difference. Sometimes it's the smaller things, the odd bit of information or someone taking the time to help out that makes a project like this possible. HEAT Labs wouldn't be where it is today without the people who've chosen to get involved, and we're incredibly grateful to all of you.</p>
+                <!-- Section 3 -->
+                <h2 id="section-3">Things we promised last year, and delivered in 2026</h2>
+                <!-- Section 4 -->
+                <h3 id="section-4">HEAT Labs comes to Steam</h3>
+                <p>January saw the launch of the HEAT Labs Steam app and thus giving the project another home and making some of our tools and resources more accessible. Over the following months, we continued to expand and improve what we offer, introducing several new features and tools, including:</p>
+                <div class="highlight-takeaways">
+                  <ul class="list-disc">
+                    <li>HEAT Labs Configurator - A handy tool for configuring various game settings, including resolution, FPS limits and launch options.</li>
+                    <li>Replay Manager - Making it easier to manage, organise and preserve your recorded World of Tanks: HEAT matches.</li>
+                    <li>Steam Supporter Items - A brand-new way to show your support for HEAT Labs through Steam's Item Store.</li>
+                    <li>HEAT Labs Mods Page - A place for mod makers to display their works with a dedicated page showing off their work.</li>
+                  </ul>
+                </div>
+                <p>It's been a busy year for the desktop app, and we're not quite finished with it yet.</p>
+                <div class="blog-image my-6">
+                  <img src="https://cdn10.heatlabs.net/blogs/misc-posts/steam-app.webp" alt="HEAT Labs Steam App" class="rounded-lg">
+                </div>
+                <p><a href="https://store.steampowered.com/app/4318510/HEAT_Labs" style="text-decoration: underline;">You can find the HEAT Labs Steam app here</a></p>
+                <!-- Section 5 -->
+                <h3 id="section-5">A new partnership: Bot-Hosting</h3>
+                <p>We've also welcomed a new partner to HEAT Labs this year: Bot-Hosting. Bot-Hosting has been our go-to provider for hosting the HEAT Labs Discord bot (Yes, the bot scares me too) which has since grown to feature in over 40 Discord servers and serving more than 1,300 users across those communities. Whoever you are, we thank you, and we hope you continue to find it useful.</p>
+                <p>To support our partnership, Bot-Hosting has provided us with an affiliate link that gives anyone signing up through it a discount on their services, while also helping support HEAT Labs in the process. If you're looking for reliable hosting for your own Discord bot or other projects, it's well worth checking them out.</p>
+                <p><a href="https://bot-hosting.net/?aff=HEATLabs" style="text-decoration: underline;">Check out Bot-Hosting</a></p>
+                <p>Of course, Bot-Hosting isn't the only way to support what we do. If you'd like to help keep HEAT Labs running, you can also support us through our Steam Supporter items, Ko-fi, Buy Me a Coffee and other available options. All of these are entirely optional, and we're grateful to everyone who chooses to support the project, whether financially or simply by using the site, contributing content or being part of the community.</p>
+                <div class="highlight-takeaways">
+                  <ul class="list-disc">
+                    <li><a href="https://ko-fi.com/heatlabs" style="text-decoration: underline;">Ko-Fi</a></li>
+                    <li><a href="https://buymeacoffee.com/heatlabs" style="text-decoration: underline;">Buy Me a Coffee</a></li>
+                    <li><a href="https://github.com/sponsors/HEATLabs" style="text-decoration: underline;">GitHub Sponsors</a></li>
+                  </ul>
+                </div>
+                <!-- Section 6 -->
+                <h3 id="section-6">The Android app: a short-lived adventure, but not the end</h3>
+                <p>Unfortunately, not every story this year has had quite the ending we were hoping for. 2026 was the year we launched our Android mobile app, but, rather unexpectedly, it's also the year we're saying goodbye to it, at least from the Google Play Store page.</p>
+                <p>Following changes to Google Play's developer policies, we made the difficult choice to withdraw the app from the Play Store this December. This means we've had to scrap our plans for distributing mobile apps through both the Android and iOS Storefronts</p>
+                <p>We know this isn't ideal, particularly for those who enjoyed having HEAT Labs readily available on their phones. While we will still provide an Android version directly through GitHub later in 2027.</p>
+                <p>It's certainly not how we wanted things to go, but sometimes you have to work with what you're given. We'll keep looking at ways to make HEAT Labs accessible across different devices, even if the App Store route is no longer an option at this time.</p>
+                <!-- Section 7 -->
+                <h3 id="section-7">HEAT Labs by the numbers</h3>
+                <p>It's been quite a year for the site itself, too. Compared to 2025, our unique visitors have grown from 16.2k to an impressive 813.63k, while the number of requests served has climbed from 283.09k to 18.51 million.</p>
+                <p>That's quite a jump in just twelve months, and certainly more traffic than we ever expected when we started out. (If you listen closely you can hear the credit card crying). Whether you're a regular visitor or someone who's only just discovered us, thank you for being part of it. We’ve certainly kept the server hamsters busy.</p>
+                <!-- Section 8 -->
+                <h2 id="section-8">Looking ahead: What's coming in 2027?</h2>
+                <p>Of course, we're not planning on putting our feet up just yet. There's plenty more we'd like to bring to HEAT Labs, and some of our biggest projects are still in the works. Here's a little preview of what's on the horizon.</p>
+                <!-- Section 9 -->
+                <h3 id="section-9">A new look for Tank Pages</h3>
+                <p>One of our biggest projects for 2027 is a complete redesign of our Tank Pages. A new UX and UI design is already in development, with the goal of making the pages easier to navigate, more intuitive to use and generally a much better experience across both desktop and mobile. Alongside the redesign comes the long-awaited 3D Model Viewer.</p>
+                <p>Initially, the viewer will feature the visual models of all available vehicles. Following its initial release, we'll gradually expand it throughout the year. You can look forward to seeing custom hangers, internal modules, armour layouts and other vehicle details.</p>
+                <div class="blog-image my-6">
+                  <img src="https://cdn10.heatlabs.net/blogs/misc-posts/model-viewer-beta.webp" alt="HEAT Labs Model Viewer (BETA)" class="rounded-lg">
+                </div>
+                <p><a href="https://dev.heatlabs.net/tanks/m60a3e2" style="text-decoration: underline;">Check out the new UX</a></p>
+                <p>But it won't stop at Tank Pages. Our Agent and Map pages are also scheduled for redesigns, bringing them in line with the new visual direction and giving the entire site a more consistent experience. We don’t have an exact date on that, but as soon as we’re ready, we’ll let you know!</p>
+                <!-- Section 10 -->
+                <h3 id="section-10">Build crafting comes to HEAT Labs</h3>
+                <p>With World of Tanks: HEAT continuing to evolve, we want our Tank Pages to do a little more than simply tell you what a vehicle can do. We're working towards introducing a complete build crafting system, allowing players to experiment with different builds directly on HEAT Labs.</p>
+                <p>You'll be able to test out different combinations of modules, skills and other upgrades, helping you theorycraft potential setups without having to jump into the game every time you want to try something new. The aim is to make HEAT Labs a more useful resource for understanding your vehicles and planning how you want to play them. There's still plenty of work ahead, but we're excited about where this is going. This will also extend to the new agent skills that have been hinted at in season 4 as agents get a new skill system.</p>
+                <!-- Section 11 -->
+                <h3 id="section-11">The HEAT Labs Supporter Pack</h3>
+                <p>Last but certainly not least, we're aiming to release the HEAT Labs Supporter Pack sometime in 2027. Available as a Steam DLC, the pack will include a collection of high-quality digital goods, all designed and produced in-house by the HEAT Labs team.</p>
+                <p>It'll be another way for those who enjoy what we do to support the project, while getting something tangible in return for their contribution. We'll share more details as development progresses, but we're looking forward to finally bringing this one to life.</p>
+                <div class="blog-image my-6">
+                  <img src="https://cdn10.heatlabs.net/blogs/misc-posts/supporter-pack.webp" alt="HEAT Labs Supporter Pack Steam DLC" class="rounded-lg">
+                </div>
+                <!-- Section 12 -->
+                <h2 id="section-12">And that's a wrap on 2026</h2>
+                <p>Looking back, it's been a year of considerable growth, plenty of new ideas and more than a few challenges along the way. HEAT Labs has always been a community-driven project, built by players, for players. None of what we've achieved would have been possible without the people who contribute their time, share their knowledge, use our tools and help make the community what it is.</p>
+                <p>A special thank-you goes to our contributors, moderators, partners and everyone behind the scenes who have helped us get here. And, of course, to everyone who visits HEAT Labs and makes all the work worthwhile. We've got plenty planned for 2027, and if even half of it comes together, it's going to be another interesting year.</p>
+                <p>Thanks for being part of HEAT Labs. We'll see you in 2027.</p>
+                <p>Christmaswave & SNOW Labs</p>
+              </div>
+              <!-- Mobile Sidebar Content -->
+              <div class="mobile-sidebar-content lg:hidden mt-12">
+                <!-- Author Info -->
+                <div class="sidebar-card">
+                  <h3>About the Author</h3>
+                  <div class="author-info">
+                    <img src="https://raw.githubusercontent.com/HEATLabs/HEAT-Labs-Images/refs/heads/main/logo/logo.webp" alt="Author">
+                    <div>
+                      <h4>HEAT Labs Team</h4>
+                      <p>Developer Insights</p>
+                    </div>
+                    <div class="flex space-x-3 mt-2">
+                      <a href="https://x.com/HEAT_Labs" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-twitter"></i>
+                      </a>
+                      <a href="https://www.youtube.com/@HEATLabs-Official" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-youtube"></i>
+                      </a>
+                      <a href="https://github.com/HEATLabs" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-github"></i>
+                      </a>
+                      <a href="../discord" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-discord"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Table of Contents -->
+                <div class="sidebar-card">
+                  <h3>Table of Contents</h3>
+                  <ul class="space-y-2">
+                    <li>
+                      <a href="#introduction" class="hover:text-accent-color">Introduction</a>
+                    </li>
+                    <li>
+                      <a href="#section-3" class="hover:text-accent-color">Things we promised last year, and delivered in 2026</a>
+                    </li>
+                    <li>
+                      <a href="#section-8" class="hover:text-accent-color">Looking ahead: What's coming in 2027?</a>
+                    </li>
+                    <li>
+                      <a href="#section-12" class="hover:text-accent-color">And that's a wrap on 2026</a>
+                    </li>
+                  </ul>
+                </div>
+                <!-- Related blog -->
+                <div class="sidebar-card">
+                  <h3>Related Articles</h3>
+                  <div class="related-blog">
+                    <h4>
+                      <a href="from-pcwstats-to-heat-labs" class="hover:text-accent-color">From PCWStats to HEAT Labs</a>
+                    </h4>
+                    <p>Our rebranding process</p>
+                  </div>
+                  <div class="related-blog">
+                    <h4>
+                      <a href="views-api-outage" class="hover:text-accent-color">Views API Outage</a>
+                    </h4>
+                    <p>Learn more about our Views API Outage</p>
+                  </div>
+                  <div class="related-blog">
+                    <h4>
+                      <a href="new-playground-features" class="hover:text-accent-color">New Playground Features</a>
+                    </h4>
+                    <p>Discover our new playground features</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Desktop Sidebar -->
+            <div class="blog-sidebar hidden lg:block">
+              <!-- Author Info -->
+              <div class="sidebar-card">
+                <h3>About the Author</h3>
+                <div class="author-info">
+                  <img src="https://raw.githubusercontent.com/HEATLabs/HEAT-Labs-Images/refs/heads/main/logo/logo.webp" alt="Author">
+                  <div>
+                    <h4>HEAT Labs Team</h4>
+                    <p>Developer Insights</p>
+                    <div class="flex space-x-3 mt-2">
+                      <a href="https://x.com/HEAT_Labs" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-twitter"></i>
+                      </a>
+                      <a href="https://www.youtube.com/@HEATLabs-Official" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-youtube"></i>
+                      </a>
+                      <a href="https://github.com/HEATLabs" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-github"></i>
+                      </a>
+                      <a href="../discord" class="text-blue-500 hover:text-blue-700">
+                        <i class="fab fa-discord"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Table of Contents -->
+              <div class="sidebar-card">
+                <h3>Table of Contents</h3>
+                <ul class="space-y-2">
+                  <li>
+                    <a href="#introduction" class="hover:text-accent-color">Introduction</a>
+                  </li>
+                  <li>
+                    <a href="#section-3" class="hover:text-accent-color">Things we promised last year, and delivered in 2026</a>
+                  </li>
+                  <li>
+                    <a href="#section-8" class="hover:text-accent-color">Looking ahead: What's coming in 2027?</a>
+                  </li>
+                  <li>
+                    <a href="#section-12" class="hover:text-accent-color">And that's a wrap on 2026</a>
+                  </li>
+                </ul>
+              </div>
+              <!-- Related blog -->
+              <div class="sidebar-card">
+                <h3>Related Articles</h3>
+                <div class="related-blog">
+                  <h4>
+                    <a href="from-pcwstats-to-heat-labs" class="hover:text-accent-color">From PCWStats to HEAT Labs</a>
+                  </h4>
+                  <p>Our rebranding process</p>
+                </div>
+                <div class="related-blog">
+                  <h4>
+                    <a href="views-api-outage" class="hover:text-accent-color">Views API Outage</a>
+                  </h4>
+                  <p>Learn more about our Views API Outage</p>
+                </div>
+                <div class="related-blog">
+                  <h4>
+                    <a href="new-playground-features" class="hover:text-accent-color">New Playground Features</a>
+                  </h4>
+                  <p>Discover our new playground features</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Search Modal -->
+      <div class="search-overlay" id="searchOverlay"></div>
+      <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+          <div class="search-input-container">
+            <i class="fas fa-search search-modal-icon"></i>
+            <input type="text" placeholder="Search tanks, maps, guides..." class="search-modal-input" autofocus>
+          </div>
+          <div class="search-suggestions">
+            <p class="search-suggestions-title">Past Searches</p>
+            <div class="past-searches-tags">
+              <!-- Past searches will be dynamically inserted here -->
+            </div>
+            <div class="search-results-container">
+              <div class="search-results-placeholder">
+                <i class="fas fa-search"></i>
+                <p>Your search results will appear here</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <footer class="footer bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-10 space-y-10">
+          <!-- Top Row -->
+          <div class="footer-brand flex flex-col items-center text-center">
+            <div>
+              <h3 class="text-2xl font-semibold">HEAT Labs</h3>
+              <p class="text-gray-400">Your go-to resource for World of Tanks: HEAT statistics and gameplay information.</p>
+            </div>
+            <div class="social-icons-container">
+              <a href="https://discord.com/invite/caEFCA9ScF" class="social-icon" title="Official Discord">
+                <i class="fab fa-discord"></i>
+              </a>
+              <a href="https://x.com/HEAT_Labs" class="social-icon" title="Official X">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.youtube.com/@HEATLabs-Official" class="social-icon" title="Official YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+              <a href="https://www.tiktok.com/@heatlabs_official" class="social-icon" title="Official TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+              <a href="https://www.instagram.com/heatlabs_official" class="social-icon" title="Official Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://www.twitch.tv/HEATLabs" class="social-icon" title="Official Twitch">
+                <i class="fab fa-twitch"></i>
+              </a>
+              <a href="https://www.reddit.com/r/HEATLabs" class="social-icon" title="Official Subreddit">
+                <i class="fab fa-reddit"></i>
+              </a>
+              <a href="https://store.steampowered.com/app/4318510/HEAT_Labs" class="social-icon" title="Official Steam Group">
+                <i class="fab fa-steam"></i>
+              </a>
+              <a href="https://ko-fi.com/heatlabs" class="social-icon" title="Support on Ko-Fi">
+                <i class="fas fa-coffee"></i>
+              </a>
+              <a href="https://www.buymeacoffee.com/heatlabs" class="social-icon" title="Support on Buy Me a Coffee">
+                <i class="fas fa-mug-hot"></i>
+              </a>
+            </div>
+          </div>
+          <!-- Middle Row -->
+          <div class="grid grid-cols-1 md:grid-cols-6 gap-10 text-center">
+            <div>
+              <h3 class="text-lg font-semibold mb-2">Tools</h3>
+              <ul class="footer-links text-gray-400">
+                <li>
+                  <a href="../maps">Map Knowledge</a>
+                </li>
+                <li>
+                  <a href="../tanks">Tank Statistics</a>
+                </li>
+                <li>
+                  <a href="../asset-gallery">Asset Gallery</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2">Community</h3>
+              <ul class="footer-links text-gray-400">
+                <li>
+                  <a href="../guides">Game Guides</a>
+                </li>
+                <li>
+                  <a href="../builds">Common Builds</a>
+                </li>
+                <li>
+                  <a href="../tournaments">Tournaments</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2">HEAT Labs</h3>
+              <ul class="footer-links text-gray-400">
+                <li>
+                  <a href="../resources/about-us">About the Project</a>
+                </li>
+                <li>
+                  <a href="../blog">Official Blog</a>
+                </li>
+                <li>
+                  <a href="../news">Game News</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2">Credits</h3>
+              <ul class="footer-links text-gray-400">
+                <li>
+                  <a href="../resources/frequent-questions">Frequent Questions</a>
+                </li>
+                <li>
+                  <a href="../resources/support-us">Support the Project</a>
+                </li>
+                <li>
+                  <a href="../resources/contact-us">Contact Us</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2">Legal</h3>
+              <ul class="footer-links text-gray-400">
+                <li>
+                  <a href="../legal/terms-of-service">Terms of Service</a>
+                </li>
+                <li>
+                  <a href="../legal/project-license">Project License</a>
+                </li>
+                <li>
+                  <a href="../legal/privacy-policy">Privacy Policy</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2">Partners</h3>
+              <ul class="footer-links text-gray-400">
+                <li>
+                  <a href="https://www.hostinger.com/referral?REFERRALCODE=CYJCONTACOBK">Hostinger</a>
+                </li>
+                <li>
+                  <a href="https://uptimerobot.com/?red=heatlabs">UptimeRobot</a>
+                </li>
+                <li>
+                  <a href="https://www.printful.com/printing-services/a/HEATLabs">Printful</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!-- Contact Row -->
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-1">Contact</h3>
+            <p class="text-gray-400 mb-2">Have suggestions, found a bug or want to help?</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSew6Eig9MwuUmYjIa7wQ__1TXD-sTERRyji7u9dTnVefGApCQ/viewform?usp=dialog" target="_blank" rel="noopener noreferrer" class="btn-accent mt-4">
+              <i class="fas fa-envelope mr-2"></i>Send Feedback </a>
+            <a href="../resources/get-involved" class="btn-accent mt-4">
+              <i class="fas fa-users mr-2"></i>Get Involved </a>
+          </div>
+          <!-- Bottom Disclaimer -->
+          <div class="text-center text-sm text-gray-500 space-y-1 border-t border-gray-700 pt-1">
+            <p>HEAT Labs is a community-made project and is not associated with, endorsed by, or affiliated with <a href="https://wotheat.com" class="disclaimer-link">World of Tanks: HEAT</a> or <a href="https://www.wargaming.net" class="disclaimer-link">Wargaming.net</a>.</p>
+            <p>HEAT Labs is an official member of the World of Tanks: HEAT Content Creator Program and may feature pre-release content made available to Content Creators under embargo or NDA. Such content may be published before its official public release in accordance with the applicable permissions and embargo dates.</p>
+            <p>This work includes trademarks and/or copyrighted works that are the exclusive property of Wargaming. All rights reserved by Wargaming. This work is unofficial and is not endorsed by Wargaming.</p>
+            <p>&copy; 2025 - 2026 HEAT Labs by SINEWAVE Development. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="https://cdn0.heatlabs.net/js-static/main.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/misc.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/login-modal.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/deny-mobile.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/external-link.js"></script>
+    <script src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/swg-basic-init.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/wip-modal.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/halloween.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/christmas.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/valentines-day.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/easter-eggs/go-to.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/easter-eggs/radio.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/image-protection.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/pages/blog-pages.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/sidebar.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/theme-loader.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/search.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/warning.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/banner.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/settings.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/context-menu.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/twitch-alert.js"></script>
+    <script src="https://cdn0.heatlabs.net/js-static/modules/fix-localhost-urls.js"></script>
+  </body>
+</html>
