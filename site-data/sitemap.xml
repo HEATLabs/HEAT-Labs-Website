@@ -710,6 +710,18 @@
 		<priority>0.6</priority>
 	</url>
 	<url>
+		<loc>https://heatlabs.net/playground/tank-workshop</loc>
+		<lastmod>2026-11-19</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://heatlabs.net/playground/game-tracker</loc>
+		<lastmod>2026-11-19</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
 		<loc>https://heatlabs.net/resources/about-us</loc>
 		<lastmod>2026-11-19</lastmod>
 		<changefreq>weekly</changefreq>
