@@ -380,98 +380,116 @@ Stay fabulous, dev friend.
       </div>
     </div>
   </header>
-  <!-- Agent Header -->
-  <section class="agent-header">
-    <div class="container mx-auto px-4">
-      <div class="agent-meta">
-        <span class="agent-status-badge">Unknown</span>
-        <span>
-              <i class="fas fa-users mr-1"></i> Number of Tanks: </span>
-      </div>
-      <h1 class="agent-title">Agent</h1>
-      <p class="agent-description">This agent is not documented. Statistics, details, and player feedback will be added once it's fully documented.</p>
-    </div>
-  </section>
-  <!-- Agent Content -->
-  <section class="section py-8">
-    <div class="container mx-auto px-4">
-      <div class="agent-content-wrapper">
-        <!-- Main Content -->
-        <div class="agent-main-content">
-          <!-- agent Image -->
-          <div class="agent-image mb-8">
-            <img src="https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp" alt="M1E1 agent" class="rounded-lg shadow-lg">
-          </div>
-          <!-- Ability Overview -->
-          <div class="mb-12">
-            <h2 id="ability-overview">Ability Overview</h2>
-            <div class="abilities-grid" id="abilities-container">
-              <!-- Abilities will be dynamically inserted here by JavaScript -->
+      <!-- Agent Hero -->
+      <section class="agent-hero">
+        <div class="agent-hero-header">
+          <div class="container mx-auto px-4">
+            <div class="agent-meta">
+              <span class="agent-status-badge">Unknown</span>
+              <span class="agent-tank-count"><i class="fas fa-users mr-1"></i> Number of Tanks: </span>
             </div>
-          </div>
-          <!-- Trait Overview -->
-          <div class="mb-12">
-            <h2 id="trait-overview">Trait Overview</h2>
-            <div class="abilities-grid" id="trait-container">
-              <!-- Agent Trait will be dynamically inserted here by JavaScript -->
-            </div>
-          </div>
-          <!-- Compatible Agents -->
-          <div class="mb-12">
-            <h2 id="compatible-tanks">Compatible Tanks</h2>
-            <p class="mb-4 text-center">All tanks that this agent can use</p>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8" id="tanks-container">
-              <!-- Tanks will be dynamically inserted here by JavaScript -->
-            </div>
-            <div class="agent-button text-center mt-8">
-              <a href="../tanks" class="btn-accent">
-                <i class="fa-solid fa-id-badge mr-2"></i>View All Vehicles </a>
-              <a href="../agents" class="btn-accent mt-4">
-                <i class="fas fa-arrow-left mr-2"></i>Back to Agent Insights </a>
-            </div>
+            <h1 class="agent-title agent-hero-title">Agent</h1>
           </div>
         </div>
-        <!-- Desktop Sidebar -->
-        <div class="agent-sidebar hidden lg:block">
-          <!-- Map Quick Facts -->
-          <div class="sidebar-card">
-            <h3>Agent Quick Facts</h3>
-            <ul class="space-y-2">
-              <li>
-                <strong>Agent Status:</strong> Info coming soon
-              </li>
-              <li>
-                <strong>Number of Tanks:</strong> Info coming soon
-              </li>
-            </ul>
+        <div class="agent-hero-media">
+          <img class="agent-hero-backdrop" src="https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp" alt="" aria-hidden="true">
+          <img class="agent-hero-image" src="https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp" alt="Agent">
+          <div class="agent-hero-loading">
+            <div class="agent-hero-spinner"></div>
+            <p>Loading agent...</p>
           </div>
-          <!-- Related Guides -->
-          <div class="sidebar-card">
-            <h3>Related Guides</h3>
-            <div class="related-guide">
-              <!-- Guides will be dynamically populated by JavaScript -->
-              <div class="related-guide-loading">
-                <div class="flex items-center justify-center py-4">
-                  <div class="animate-spin rounded-full h-6 w-6 border-b-2 border-blue-500"></div>
-                  <span class="ml-2 text-gray-400">Loading guides...</span>
+        </div>
+        <div class="agent-hero-controls">
+          <button type="button" class="agent-control-btn" id="agentHeroExpand" aria-label="View full image" title="View full image">
+            <i class="fas fa-expand"></i>
+          </button>
+        </div>
+      </section>
+      <!-- Agent Content -->
+      <section class="section py-8">
+        <div class="container mx-auto px-4">
+          <div class="agent-content-wrapper">
+            <!-- Main Content -->
+            <div class="agent-main-content">
+              <!-- Tab Navigation -->
+              <div class="agent-tabs-nav">
+                <button class="agent-tab-btn active" data-tab="tab-core">
+                  <i class="fas fa-microchip"></i>
+                  <span>Core Details</span>
+                </button>
+              </div>
+              <!-- Tab Content Container -->
+              <div class="agent-tabs-content">
+                <div class="agent-tab-panel active" id="tab-core">
+                  <!-- Ability Overview -->
+                  <div class="core-subsection">
+                    <div class="core-subsection">
+                      <p class="agent-story-text text-center">Loading story...</p>
+                    </div>
+                    <h2 id="ability-overview">Ability Overview</h2>
+                    <div class="abilities-grid" id="abilities-container">
+                      <!-- Abilities will be dynamically inserted here by JavaScript -->
+                    </div>
+                    <h2 id="trait-overview">Trait Overview</h2>
+                    <div class="abilities-grid" id="trait-container">
+                      <!-- Agent Trait will be dynamically inserted here by JavaScript -->
+                    </div>
+                    <h2 id="compatible-tanks">Compatible Tanks</h2>
+                    <p class="mb-4 text-center">All tanks that this agent can use</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8" id="tanks-container">
+                      <!-- Tanks will be dynamically inserted here by JavaScript -->
+                    </div>
+                    <div class="agent-button text-center mt-8">
+                      <a href="../tanks" class="btn-accent">
+                        <i class="fa-solid fa-id-badge mr-2"></i>View All Vehicles </a>
+                      <a href="../agents" class="btn-accent mt-4">
+                        <i class="fas fa-arrow-left mr-2"></i>Back to Agent Insights </a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
-            <div class="button text-center mt-4">
-              <a href="../guides">View all Guides →</a>
-            </div>
-          </div>
-          <!-- Agent Gallery -->
-          <div class="sidebar-card">
-            <h3>Agent Gallery</h3>
-            <div class="grid grid-cols-2 gap-2" id="agentGalleryContainer">
-              <!-- Gallery images will be dynamically inserted here -->
+            <!-- Desktop Sidebar -->
+            <div class="agent-sidebar hidden lg:block">
+              <!-- Map Quick Facts -->
+              <div class="sidebar-card">
+                <h3>Agent Quick Facts</h3>
+                <ul class="space-y-2">
+                  <li>
+                    <strong>Agent Status:</strong> Info coming soon
+                  </li>
+                  <li>
+                    <strong>Number of Tanks:</strong> Info coming soon
+                  </li>
+                </ul>
+              </div>
+              <!-- Related Guides -->
+              <div class="sidebar-card">
+                <h3>Related Guides</h3>
+                <div class="related-guide">
+                  <!-- Guides will be dynamically populated by JavaScript -->
+                  <div class="related-guide-loading">
+                    <div class="flex items-center justify-center py-4">
+                      <div class="animate-spin rounded-full h-6 w-6 border-b-2 border-blue-500"></div>
+                      <span class="ml-2 text-gray-400">Loading guides...</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="button text-center mt-4">
+                  <a href="../guides">View all Guides →</a>
+                </div>
+              </div>
+              <!-- Agent Gallery -->
+              <div class="sidebar-card">
+                <h3>Agent Gallery</h3>
+                <div class="grid grid-cols-2 gap-2" id="agentGalleryContainer">
+                  <!-- Gallery images will be dynamically inserted here -->
+                </div>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
   <!-- Search Modal -->
   <div class="search-overlay" id="searchOverlay"></div>
   <div class="search-modal" id="searchModal">
